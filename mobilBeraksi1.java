@@ -3,7 +3,7 @@ class mobil {
     int tahunProduksi;
 }
 
-public class mobilBeraksi{
+public class mobilBeraksi1{
     public static void main(String[] args) {
         mobil mobilku = new mobil();
 
