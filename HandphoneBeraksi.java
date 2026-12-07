@@ -1,4 +1,3 @@
-// package hp;
 public class HandphoneBeraksi {
     public static void main(String[] args) {
        handpone telponKu = new handpone();   

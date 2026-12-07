@@ -1,4 +1,3 @@
-// package hp;
 public class handpone {
     void hidupkan() {
         System.out.println("hp di hidupan");
