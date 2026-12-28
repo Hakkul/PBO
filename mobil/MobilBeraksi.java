@@ -3,7 +3,7 @@ public class MobilBeraksi {
 Mobil mbl = new Mobil("Marcedes Benz","Sport");
 mbl.setBahanBakar("Bensin");
 mbl.setCC(15000.00);
-//dapatkan informasi dari mobil
+//dapatkan informasi dari file Mobil.java
 System.out.println("Merk : "+mbl.getMerk());
 System.out.println("Jenis : "+mbl.getJenis());
 System.out.println("Bahan Bakar : "+mbl.getBB());

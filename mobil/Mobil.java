@@ -1,11 +1,10 @@
 public class Mobil {
-    //instansi
+
 private String merk;
 private String jenis;
 private String bahanbakar;
 private double cc;
 
-//konstruktor
 public Mobil(String mrk, String jns){
 merk = mrk;
 jenis = jns;
